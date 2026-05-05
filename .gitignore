@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.vscode/
+blogs/
+linkedin/
+docs/
+ai-agents-software-development-research.md
